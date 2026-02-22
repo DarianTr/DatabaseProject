@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
+@import url('https://fonts.googleapis.com/css?family=Quicksand&display=swap');
+
+.login-page {
+    max-width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.login-page h2 {
+    text-align: center;
+    color: #0056b3;
+    border-bottom: 1px solid #0056b3;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.username, .password {
+    width: 80%;
+    font-family: 'Muli', sans-serif;
+}
+
+.username input, .password input {
+    font-family: 'Muli', sans-serif;
+    background-color: #fff;
+    border: 1px solid #333;
+    margin: 10px;
+    display: flex;
+}
+
+.username input:focus, .password input:focus {
+    outline: 2px solid #0056b3;
+    border: 1px solid #f2f2f2;
+}
+
+.login-page button {
+    display: flex;
+    font-family: 'Muli', sans-serif;
+    border: 1px solid #333;
+    /*border-radius: 5px;*/
+    background-color: #fff;
+    color: #333;
+    cursor: pointer;
+}
+
+.login-page button:hover {
+    border: 1px solid #fff;
+    outline: 2px solid #0056b3;
+}
+
+.login-button {
+    margin: 10px;
+}
+
+.Name h1 {
+    color: #f2f2f2;
+}
+
+.link {
+    color: #0056b3;
+    cursor: pointer;
+}
+
+.logintext {
+    display: block;
+    margin: 10px;
+}

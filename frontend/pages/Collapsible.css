@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+
+.Collapsible {
+    font-family: 'Quicksand', serif;
+}
+
+.title {
+    cursor: pointer;
+}
+
+.icon {
+    font-family: 'Material Icons', sans-serif;
+    float: right;
+    color: grey;
+}
+
+.content {
+    overflow: hidden;
+    transition: height 0.3s ease;
+    height: 0;
+}
+
+.content.expanded {
+    height: auto;
+}

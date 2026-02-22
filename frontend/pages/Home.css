@@ -1,0 +1,23 @@
+.global-leaderboard {
+    width: 50%;
+    float: right;
+    /*background-color: #333333;*/
+    border-radius: 5px;
+    border: 1px solid #333;
+    margin: 5px;
+}
+
+.Levelansicht {
+    width: 50%;
+    float: left;
+    border-radius: 5px;
+    border: 1px solid #333;
+    margin: 5px;
+
+    /*background-color: #333333;*/
+}
+
+.list {
+    margin: auto;
+    width: 50%;
+}

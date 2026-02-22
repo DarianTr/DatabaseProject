@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+
+
+
+
+.level-icon {
+    font-family: 'Material Icons', sans-serif;
+    /*float: left;*/
+    color: grey;
+    cursor: pointer;
+    display: block;
+    margin: 5px;
+    margin-top: 21px;
+    vertical-align: top;
+    align-self: start;
+    /*justify-content: left;*/
+}
+
+.level-item {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+}
+
+
+.module-header {
+    min-width: 100%;
+}
+
+
+.module-item {
+    display: flex;
+    cursor: pointer;
+    align-items: center;
+    align-content: flex-start;
+
+}
+
+div.is-disabled
+{
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+
+.tries {
+    float: right;
+    margin-left: 40px;
+}
+
+.module-header ul {
+    list-style-type: none;
+}

@@ -1,0 +1,143 @@
+
+.level-container {
+    width: 43%;
+    /*max-width: 800px;*/
+    margin: 0 auto;
+    margin-left: 1%;
+    margin-right: 1%;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    float: left;
+}
+
+.level-container h1 {
+    text-align: center;
+    color: #333;
+    font-family: 'Quicksand', sans-serif;
+}
+
+.description {
+    margin-bottom: 20px;
+}
+
+.description p {
+    font-family: 'Muli', serif;
+    font-size: 16px;
+}
+
+.status {
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-family: 'Muli', serif;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+}
+
+.editor {
+    outline: 1px solid #333;
+}
+
+.button button {
+    margin: 10px;
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0056b3;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Muli', sans-serif;
+}
+
+
+/*.button button:hover {*/
+/*    background-color: #0056b3;*/
+/*}*/
+
+.nextButton{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.fixedheight {
+    overflow: auto;
+    height: 800px;
+}
+
+
+.tableSQL {
+    overflow: scroll;
+    max-height: 200px;
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 0.9em;
+    font-family: Muli, sans-serif;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    min-width: 400px;
+}
+
+.tableSQL thead tr {
+    background-color: #0056b3;
+    color: #ffffff;
+    text-align: left;
+}
+
+.tableSQL th,
+.tableSQL td {
+    padding: 12px 15px;
+}
+
+
+.tableSQL tbody tr {
+    border-bottom: 1px solid #dddddd;
+}
+
+.tableSQL tbody tr:nth-of-type(even) {
+    background-color: #f3f3f3;
+}
+
+.tableSQL tbody tr:last-of-type {
+    border-bottom: 2px solid #0056b3;
+}
+
+
+.sql-answer {
+    overflow: auto;
+    max-height: 400px;
+}
+
+/*.sql-answer table thead td {*/
+/*    position: sticky;*/
+/*    top: 0;*/
+/*    margin: auto;*/
+/*    display: flex;*/
+/*}*/
+
+.column {
+    width: 22%;
+    /*max-width: 800px;*/
+    margin-left: 1%;
+    margin-right: 1%;
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    float: left;
+}
+
+.rows {
+    content: "";
+    display: flex;
+    clear: both;
+    align-self: center;
+    align-content: center;
+    width: 100%;
+}
